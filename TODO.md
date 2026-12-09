@@ -6,3 +6,4 @@
 5. 檢查加速規接頭、SG-3227 與 I-8014W 接地端子有無受潮/氧化/鬆動（12-07～12-08 振動 60 Hz 共模事件）
 6. ~~確認 ET-2215H 供電方式~~ ✅ 2026-12-09 照片確認：ET-2215H（非 PoE），由 DC24+ 端子供電
 7. 2026-12-09 資料搬移:桌面 `data` 資料夾現只留 2026-12-07 16:20 回裝後的資料;之前的資料(含舊 log、viz、low_freq 舊列)移至桌面 `taiwan-water-rul-est/archive/old-data/`(同目錄結構)。舊報告中的資料路徑請改到該處找
+8. 2026-12-09 程式搬移:本資料夾由桌面 `ncku-daq` 搬到 `taiwan-water-rul-est/daq-logger`(分析專案的子模組);排程工作 PumpMonitorLogger 已改指向新位置,`start_pump_monitor.bat` 改為不寫死路徑
